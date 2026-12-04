@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://www.linkedin.com/in/fernanda-r-41a4803b0>
+  <a href="https://www.linkedin.com/in/fernanda-r-41a4803b0">
     <img src="https://img.shields.io/badge/LINKEDIN-0A9BCD?style=for-the-badge" alt="LinkedIn">
   </a>
 
-  <h1>👩‍💻 Fernanda</h1>
+  <h1>👩‍💻 Fernanda Rocha</h1>
   <p>Ciência da Computação | Desenvolvimento de Sistemas</p>
 </div>
 
